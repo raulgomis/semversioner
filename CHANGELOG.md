@@ -1,6 +1,10 @@
 # Changelog
 Note: version releases in the 0.x.y range may introduce breaking changes.
 
+## 3.1.1
+
+- patch: Upgrade locked dependencies and GitHub Actions workflow versions
+
 ## 3.1.0
 
 - minor: Add PEP 561 py.typed marker for downstream static type checking

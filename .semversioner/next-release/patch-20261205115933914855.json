@@ -1,4 +1,0 @@
-{
-  "type": "patch",
-  "description": "Upgrade locked dependencies and GitHub Actions workflow versions"
-}
