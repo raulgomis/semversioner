@@ -1,6 +1,11 @@
 # Changelog
 Note: version releases in the 0.x.y range may introduce breaking changes.
 
+## 3.1.2
+
+- patch: Require Jinja2 3.1.6 or later to exclude known vulnerable sandbox releases.
+- patch: Update development dependencies and pin CI actions to verified release commits.
+
 ## 3.1.1
 
 - patch: Upgrade locked dependencies and GitHub Actions workflow versions
