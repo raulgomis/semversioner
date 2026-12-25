@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Update development dependencies and pin CI actions to verified release commits."
+}

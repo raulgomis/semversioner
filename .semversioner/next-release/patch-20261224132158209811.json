@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Require Jinja2 3.1.6 or later to exclude known vulnerable sandbox releases."
+}
